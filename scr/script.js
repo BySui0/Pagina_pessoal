@@ -67,7 +67,7 @@
         const secret = document.documentElement.classList.toggle("theme-secret");
         swapImage(bannerImg, secret);
         swapImage(musicCover, secret);
-        showToast(secret ? "Easter egg encontrado! ✦" : "De volta ao azul ✦");
+        showToast(secret ? "Achou o secret do site ✦" : "De volta ao azul ✦");
       }
     });
 
