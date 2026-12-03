@@ -1,6 +1,7 @@
 # Sui • Perfil
  
 Página de perfil pessoal com minhas redes sociais, uma música em destaque e um easter egg escondido. Projeto de **Web Code**.
+https://bysui0.github.io/Pagina_pessoal/
  
 ## Funcionalidades
  
